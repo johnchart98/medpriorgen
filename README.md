@@ -4,7 +4,7 @@ Code for **Towards Plausible Anatomy in Joint Medical Image and Mask Diffusion**
 
 MedPriorGen jointly generates medical images and their segmentation masks with a dual stream
 latent diffusion model. When trained on small datasets, joint diffusion models can produce
-anatomically implausible masks and unrealistic image textures. MedPriorGen addresses two sources
+anatomically implausible masks and images that lack the fine detail of real scans. MedPriorGen addresses two sources
 of these errors:
 
 * **Prior sampling start.** Sampling starts from priors fitted on the training latents instead of
