@@ -1,0 +1,22 @@
+# Tested with Python 3.10 and CUDA 12.1
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.2.2
+torchvision==0.17.2
+diffusers==0.27.2
+transformers==4.49.0
+accelerate==0.28.0
+huggingface_hub==0.26.0
+safetensors==0.5.2
+numpy==1.26.3
+scipy==1.15.3
+pandas==2.3.3
+Pillow==11.1.0
+opencv-python-headless==4.9.0.80
+scikit-image==0.21.0
+scikit-learn==1.7.2
+MedPy==0.5.2
+nibabel==5.3.2
+SimpleITK==2.4.1
+monai==1.4.0
+open_clip_torch==3.3.0
+pytorch-fid==0.3.0
