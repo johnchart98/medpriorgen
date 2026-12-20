@@ -99,7 +99,7 @@ with 100 DDIM steps (guidance scale 7.5). `--start normal` samples from N(0, I) 
 
 All evaluation scripts read the prepared real data and the sample folders written by `sample.py`.
 
-**Image fidelity** (FID and KID with Inception v3, FMD with RadImageNet ResNet50, CMMD with CLIP
+**Image fidelity** (FID and KID, FMD with RadImageNet ResNet50, CMMD with CLIP
 ViT-B/32; lower is better) against the held out real images. FMD needs the RadImageNet ResNet50
 weights from the [RadImageNet](https://github.com/BMEII-AI/RadImageNet) authors:
 
